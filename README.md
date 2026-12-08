@@ -1,5 +1,7 @@
 # Multithreaded System Health Monitoring and Process Management System
 
+![Language](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Platform](https://img.shields.io/badge/platform-Desktop-24292F?logo=project&logoColor=white) ![Stars](https://img.shields.io/github/stars/shoaibarshad80/Multithreaded-System-Health-Monitoring-?style=social) ![Last%20Commit](https://img.shields.io/github/last-commit/shoaibarshad80/Multithreaded-System-Health-Monitoring-/main?label=last%20commit)
+
 Operating Systems course project - Riphah International University,
 Department of Software Engineering.
 
@@ -220,3 +222,9 @@ DataStore needs its mutex.
 5. Run `python tests/race_demo.py` - show lost updates without a lock.
 6. History tab - show the utilization trend loaded from SQLite.
 7. Close the app - explain the clean shutdown (Event signals, threads join).
+
+---
+
+⭐ **Found this project useful? Give it a star — it really helps!**
+
+Connect: [GitHub](https://github.com/shoaibarshad80) · [Portfolio](https://shoaibarshad-seven.vercel.app) · [LinkedIn](https://linkedin.com/in/shoaib-arshad-24200339b)
